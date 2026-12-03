@@ -1,0 +1,14 @@
+{
+  "/api/contact/route": "/api/contact",
+  "/robots.txt/route": "/robots.txt",
+  "/sitemap.xml/route": "/sitemap.xml",
+  "/_not-found/page": "/_not-found",
+  "/page": "/",
+  "/services/digital-marketing/page": "/services/digital-marketing",
+  "/services/medical-billing/page": "/services/medical-billing",
+  "/services/telecalling/page": "/services/telecalling",
+  "/services/web-development/page": "/services/web-development",
+  "/services/data-entry/page": "/services/data-entry",
+  "/contact/page": "/contact",
+  "/about/page": "/about"
+}

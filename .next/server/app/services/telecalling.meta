@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/services/layout,_N_T_/services/telecalling/layout,_N_T_/services/telecalling/page,_N_T_/services/telecalling"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/bc6048300be8c48a89c158d83a9deac276e3d910bf8018ee2f4b630bd653243e/$/services/telecalling",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/services/telecalling/page"
+    },
+    "isFallback": false
+  }
+}

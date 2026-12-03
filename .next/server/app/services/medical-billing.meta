@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/services/layout,_N_T_/services/medical-billing/layout,_N_T_/services/medical-billing/page,_N_T_/services/medical-billing"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/2d9aaa14e2fb43dca6b46078b70639af5ca3754b2971af63069a15e573728622/$/services/medical-billing",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/services/medical-billing/page"
+    },
+    "isFallback": false
+  }
+}

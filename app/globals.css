@@ -1,0 +1,83 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #0a1f5c;
+  --navy-deep: #050e2e;
+  --royal: #0b4fd8;
+  --sky: #00a8ff;
+  --tint: #eaf4ff;
+  --ink: #0b1b3f;
+  --muted: #5b6b8c;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: #ffffff;
+  color: var(--ink);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-poppins), system-ui, -apple-system, sans-serif;
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-blue-gradient px-6 py-3.5 font-heading text-sm font-semibold text-white shadow-glow-sm transition-all duration-300 hover:-translate-y-0.5 hover:bg-blue-gradient-hover hover:shadow-glow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky focus-visible:ring-offset-2;
+  }
+
+  .btn-secondary-dark {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-sky/40 bg-white/10 px-6 py-3.5 font-heading text-sm font-semibold text-white backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-sky hover:bg-white/15 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sky focus-visible:ring-offset-2 focus-visible:ring-offset-navy-deep;
+  }
+
+  .btn-secondary-light {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-royal/25 bg-white px-6 py-3.5 font-heading text-sm font-semibold text-royal transition-all duration-300 hover:-translate-y-0.5 hover:border-royal hover:bg-tint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-royal focus-visible:ring-offset-2;
+  }
+
+  .text-gradient-blue {
+    @apply bg-gradient-to-r from-royal to-sky bg-clip-text text-transparent;
+  }
+
+  .text-gradient-sky {
+    @apply bg-gradient-to-r from-white via-sky-soft to-sky bg-clip-text text-transparent;
+  }
+
+  .glass-dark {
+    @apply rounded-2xl border border-sky/20 bg-white/[0.06] backdrop-blur-md shadow-[0_12px_36px_rgba(0,168,255,0.12)];
+  }
+
+  .glass-light {
+    @apply rounded-2xl border border-royal/10 bg-white/90 backdrop-blur-md shadow-card;
+  }
+
+  .section-badge-light {
+    @apply inline-flex items-center gap-2 rounded-full border border-royal/20 bg-tint px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-royal;
+  }
+
+  .section-badge-dark {
+    @apply inline-flex items-center gap-2 rounded-full border border-sky/30 bg-sky/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-sky-soft;
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/services/layout,_N_T_/services/web-development/layout,_N_T_/services/web-development/page,_N_T_/services/web-development"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/52d39b775b2e7cc8256abf11ca1bf287a51f24726a95683b21d678d861eeec07/$/services/web-development",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/services/web-development/page"
+    },
+    "isFallback": false
+  }
+}
